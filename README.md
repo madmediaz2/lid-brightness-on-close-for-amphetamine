@@ -4,7 +4,7 @@ A tiny macOS daemon that saves battery when you're running [Amphetamine](https:/
 
 ## What it's for
 
-[Amphetamine](https://apps.apple.com/app/amphetamine/id937984704) lets you keep a Mac awake with the lid shut — handy when you're AirPlaying audio/video, running a long job, or using the Mac as a headless server. But with the lid closed, the built-in display is normally forced off entirely by macOS, which is fine... except when you *want* the screen active behind the scenes (e.g. certain AirPlay/casting or capture setups) and it stays lit at full brightness, quietly draining your battery for a screen nobody's looking at.
+[Amphetamine](https://apps.apple.com/app/amphetamine/id937984704) lets you keep a Mac awake with the lid shut — handy when you're AirPlaying audio/video, mirroring or extending your full screen to another display, running a long job, or using the Mac as a headless server. But with the lid closed, the built-in display is normally forced off entirely by macOS, which is fine... except when you *want* the screen active behind the scenes (e.g. AirPlay/screen mirroring, casting, or capture setups) and it stays lit at full brightness, quietly draining your battery for a screen nobody's looking at.
 
 This daemon fixes that: it watches the lid (clamshell) sensor, and only while Amphetamine has an active keep-awake session running, it drops the display brightness to 0 the moment you close the lid. When you open the lid again, it restores your previous brightness automatically. No more paying a full-brightness battery tax for a screen that's face-down on your desk.
 
